@@ -1,24 +1,38 @@
 ## Group Members & Daily Breakdown
 ---
 
-### Zohaib Khaliq, Danny Morgan, Kevin Kusky, Isaac Owens
+### Zohaib Khaliq (Team Asst/ Flex)
+### Danny Morgan (Backend Lead) 
+### Kevin Kusky (Frontend Lead)
+### Isaac Owens (Team Lead)
 
 ## June 15th, Day 1
 
-Zohaib
-- Build out folder structure for project 
+#### Zohaib
+  - Build out folder structure for project
+  - Research APIs with Fronted Lead 
+  - Finish auth (login, register, logout)
 
-Danny
-- Begin database and schema structuring
+#### Danny
+  - Research APIs with Flex
+  - Finish auth (login, register, logout)
 
-Kevin
-- Start building out basic component structure for React
+#### Kevin
+  - Start building out basic component structure for React
+  - Begin structure for login/ signup forms
+  - Begin css styling and create clean/ organized folder structure
+    - Components
+    - Sass CSS files
+    - 
 
-Isaac 
-- Continue fleshing out README.md and assist Zohaib in framing the next parts of the project for Day 2
+#### Isaac 
+  - Continue fleshing out README.md and assist Zohaib in framing the next parts of the project for Day 2
 
-All
-- Standup meeting and discuss if day-to-day schedule needs to be adjusted
+#### All
+  - End of day standup meeting
+    - Share successes and challenges
+    - Talk over next steps
+    - Discuss if day-to-day schedule needs to be adjusted
 
 ## June 16th, Day 2
 
