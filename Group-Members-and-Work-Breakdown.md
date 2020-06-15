@@ -52,7 +52,7 @@
 
 #### Zohaib
   - Work with Backend Lead to finish up user auth
-  - Work with Backend Lead to build out base for database schema
+  - Work with Backend Lead to continue build out base for database schema
   - Work with Frontend Lead to join backend routes and React actions/reducers
   - Work with Frontend Lead to build out actions/ reducers for Hunts
 
@@ -64,8 +64,8 @@
       - new, create, index, destroy, edit
 
 #### Kevin
-  - Complete design and structure for user auth forms and error rendering if needed
-  - Start building out action creators and reducers for React/ Redux cycle
+  - Complete user auth forms and error rendering if needed
+  - Start building out action creators and reducers for Hunts
   - Start Hunt Create Form using wireframes for reference
 
 #### Isaac
@@ -81,7 +81,7 @@
 ## June 17th, Day 3, Make a Hunt/ Take a Challenge
 
 #### Zohaib
-- Orchestrate bringing Kevin and Danny's work together for integration testing
+- Orchestrate bringing Frontend and Backend work together for integration testing
 
 #### Danny
 - Create methods for photo comparison score return, continue to build out routes, and actions as methods are created
@@ -95,19 +95,19 @@
 
 #### All
 
-## June 18th, Day 4
+## June 18th, Day 4, Take a Challenge
 
 - Finish up any additional animations to make the site more interactive and fun
 - Finish up integration testing and address any time complexities or runtime inefficiencies
 - Start to prepare the app for Heroku deployment
 
-## June 19th, Day 5
+## June 19th, Day 5, Take a Challenge/ Streamlining
 
 - Create Demo User
 - Complete User Stats Page
 - Play with the app and find any gaps in flow, functionality, and features
 
-## June 20th, Day 6
+## June 20th, Day 6, Polish Design Docs/ Styling/ Streamlining
 
 - Complete Production README.md
 - Polish styling
