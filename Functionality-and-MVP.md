@@ -2,7 +2,12 @@
 ---
 
 - User authorization: login, logout, signup
+- Create a Hunt
+  * Image Upload
+  * Image Archive
+  * Drag and Drop
+- Completing a hunt
+  * Scoring
+  * Image comparison
+  * Expiration
 - Infinite scroll feed populated by previous hunt winner submissions
-- Drag and drop functionality for photo uploading
-- Photo comparison upon completion of a hunt
-- Hunt expiration allowing a Hunt to be closed, saved, scored, and posted automatically upon expiry
