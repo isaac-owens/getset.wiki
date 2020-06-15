@@ -81,7 +81,7 @@
 ## June 17th, Day 3, Make a Hunt/ Take a Challenge
 
 #### Zohaib
-- Orchestrate bringing Frontend and Backend work together for integration testing
+- Work with Backend Lead to finish up Make A Hunt Feature
 
 #### Danny
 - Create methods for photo comparison score return, continue to build out routes, and actions as methods are created
