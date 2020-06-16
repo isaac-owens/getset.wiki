@@ -72,7 +72,7 @@
   - Start to connect and test AWS S3 SDK for Node.js
   - Continue fleshing out README.md and detail tasks for Day 3
   - Continue to study the MERN Curriculum and technologies to support the group for debugging/ questions
-  - EOD work with Zohaib to deploy the app with heroku 
+  - EOD work with Zohaib to deploy the app to heroku 
 
 #### All
   - End of day standup meeting
@@ -83,17 +83,24 @@
 ## June 17th, Day 3, Make a Hunt/ Take a Challenge
 
 #### Zohaib
-- Work with Backend Lead to finish up Make A Hunt Feature
+  - Work with Backend Lead to finish up routes for fronted end thunk actions
+  - Work with Frontend creating thunk action creators and reducers
+  - Work with Frontend to set up props for components created up to this point
 
 #### Danny
-- Create methods for photo comparison score return, continue to build out routes, and actions as methods are created
+  - Create Demo User
+  - Configure multer package
+  - Continue to build out routes
+  - Create methods for photo comparison score return
 
 #### Kevin
-- Finish index pages, test with seed data from backend database
-- Apply finishing styling to splash, login, and landing page
+  - Add Demo User button to login page
+  - Finish index pages, test with seed data from backend database
+  - Apply finishing styling to splash, login, and landing page
 
 #### Isaac 
-- Continue working on README.md and start collecting code snippets and the general 'story' of the app
+  - Complete Tech Dependencies section of README.md
+  - Continue working on README.md and start collecting code snippets and the general 'story' of the app
 
 #### All
  - End of day standup meeting
@@ -102,19 +109,41 @@
     - Discuss if day-to-day schedule needs to be adjusted
 
 ## June 18th, Day 4, Take a Challenge
+#### Zohaib
+  - Work with Frontend Lead to finish up any additional animations to make the site more interactive and fun
 
-- Finish up any additional animations to make the site more interactive and fun
-- Finish up integration testing and address any time complexities or runtime inefficiencies
-- Start to prepare the app for Heroku deployment
+#### Danny
+  - Finish up integration testing and address any time complexities or runtime inefficiencies
+
+#### Kevin
+  - Add any additional textural css, complete effects on all buttons, links, etc.
+  - Start integration testing with pictures from the seed database
+
+#### Isaac
+  - Work with Frontend on quality control and final Aesthetics
+  - Overall review for backend
+  - Add images, color, and final structure to README.md
+  - Collect photo and short bio from all team members
 
 ## June 19th, Day 5, Take a Challenge/ Streamlining
+#### Zohaib
+  - Work with Frontend Lead to tie up any bugs or code smells
+  - Work with Backend Lead to tie up any bugs or code smells
+  - Assist Team Lead with final details on README.md
 
-- Create Demo User
-- Complete User Stats Page
+#### Danny
+  - Finalize user score algorithm
+  - Finish formatting user stats json response
+
+#### Kevin
+ - Complete User Stats Page
+
+#### Isaac
 - Play with the app and find any gaps in flow, functionality, and features
 
 ## June 20th, Day 6, Polish Design Docs/ Styling/ Streamlining
-
-- Complete Production README.md
-- Polish styling
+### All Team Members
+- Complete and review README.md
+- Polish overall styling
 - Finish integration testing, hunt for bugs, if there is time, add more animation and movement to pages
+- Push production code to heroku and play our new game!!
