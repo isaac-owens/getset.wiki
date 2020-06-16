@@ -51,7 +51,7 @@
 ## June 16th, Day 2, User Auth/ Make A Hunt
 
 #### Zohaib
-  - Work with Backend Lead to finish up user auth
+  - Work with Frontend Lead to finish up user auth
   - Work with Backend Lead to continue build out base for database schema
   - Work with Frontend Lead to join backend routes and React actions/reducers
   - Work with Frontend Lead to build out actions/ reducers for Hunts
@@ -69,8 +69,10 @@
   - Start Hunt Create Form using wireframes for reference
 
 #### Isaac
+  - Start to connect and test AWS S3 SDK for Node.js
   - Continue fleshing out README.md and detail tasks for Day 3
   - Continue to study the MERN Curriculum and technologies to support the group for debugging/ questions
+  - EOD work with Zohaib to deploy the app with heroku 
 
 #### All
   - End of day standup meeting
@@ -94,6 +96,10 @@
 - Continue working on README.md and start collecting code snippets and the general 'story' of the app
 
 #### All
+ - End of day standup meeting
+    - Share successes and challenges
+    - Talk over next steps
+    - Discuss if day-to-day schedule needs to be adjusted
 
 ## June 18th, Day 4, Take a Challenge
 
