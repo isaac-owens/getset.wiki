@@ -83,14 +83,14 @@
 ## June 17th, Day 3, Make a Hunt/ Take a Challenge
 
 #### Zohaib
-  - Work with Backend Lead to finish up routes for fronted end thunk actions
-  - Work with Frontend creating thunk action creators and reducers
+  - Work with Backend Lead to configure multer package and AWS integration
+  - Work with Frontend creating thunk action creators and reducers once AWS integration is complete
   - Work with Frontend to set up props for components created up to this point
 
 #### Danny
   - Create Demo User
   - Configure multer package
-  - Continue to build out routes
+  - Build out routes for making a hunt
   - Create methods for photo comparison score return
 
 #### Kevin
