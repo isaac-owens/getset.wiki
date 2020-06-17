@@ -99,6 +99,8 @@
   - Apply finishing styling to splash, login, and landing page
 
 #### Isaac 
+  - Help with multer package config if needed
+  - Help create React build out if needed
   - Complete Tech Dependencies section of README.md
   - Continue working on README.md and start collecting code snippets and the general 'story' of the app
 
@@ -110,7 +112,7 @@
 
 ## June 18th, Day 4, Take a Challenge
 #### Zohaib
-  - Work with Frontend Lead to finish up any additional animations to make the site more interactive and fun
+  - Work with Frontend Lead to start incorporating animations to make the site more interactive and fun
 
 #### Danny
   - Finish up integration testing and address any time complexities or runtime inefficiencies
