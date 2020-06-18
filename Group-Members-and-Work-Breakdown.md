@@ -84,7 +84,6 @@
 
 #### Zohaib
   - Work with Backend Lead to configure multer package and AWS integration
-  - Work with Frontend creating thunk action creators and reducers once AWS integration is complete
   - Work with Frontend to set up props for components created up to this point
 
 #### Danny
@@ -112,20 +111,23 @@
 
 ## June 18th, Day 4, Take a Challenge
 #### Zohaib
-  - Work with Frontend Lead to start incorporating animations to make the site more interactive and fun
+  - Work with Frontend creating thunk action creators and reducers once AWS integration is complete
+  - Work with Frontend Lead to fix auth issues
+  - Work with Backend lead to tighten up c
 
 #### Danny
-  - Finish up integration testing and address any time complexities or runtime inefficiencies
+  - Finish cumulative score functionality
+  - Start integration testing and address any time complexities or runtime inefficiencies on React side mounting
 
 #### Kevin
+  - Finish remaining page formatting
+  - Work with Flex to create remaining thunk action creators and thread props for component containers
   - Add any additional textural css, complete effects on all buttons, links, etc.
   - Start integration testing with pictures from the seed database
 
 #### Isaac
-  - Work with Frontend on quality control and final Aesthetics
-  - Overall review for backend
-  - Add images, color, and final structure to README.md
-  - Collect photo and short bio from all team members
+- Deploy to Heroku
+- Start
 
 ## June 19th, Day 5, Take a Challenge/ Streamlining
 #### Zohaib
@@ -141,7 +143,10 @@
  - Complete User Stats Page
 
 #### Isaac
-- Play with the app and find any gaps in flow, functionality, and features
+  - Add images, color, and final structure to README.md
+  - Work with Frontend on quality control and final Aesthetics
+  - Overall review for backend
+  - Collect photo and short bio from all team members
 
 ## June 20th, Day 6, Polish Design Docs/ Styling/ Streamlining
 ### All Team Members
