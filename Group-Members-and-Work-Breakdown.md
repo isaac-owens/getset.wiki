@@ -113,21 +113,24 @@
 #### Zohaib
   - Work with Frontend creating thunk action creators and reducers once AWS integration is complete
   - Work with Frontend Lead to fix auth issues
-  - Work with Backend lead to tighten up c
+  - Work with Backend lead to tighten up code for challenge submission and cumulative score
 
 #### Danny
   - Finish cumulative score functionality
-  - Start integration testing and address any time complexities or runtime inefficiencies on React side mounting
+  - Create final routes and help clean up any issues with data transfers
+  - Start integration testing and address any mounting issues or runtime inefficiencies on React side mounting
 
 #### Kevin
   - Finish remaining page formatting
   - Work with Flex to create remaining thunk action creators and thread props for component containers
   - Add any additional textural css, complete effects on all buttons, links, etc.
+  - Finish page routing for whole site navigation
   - Start integration testing with pictures from the seed database
 
 #### Isaac
 - Deploy to Heroku
-- Start
+- Assist any team member that needs backup
+- Focus on completing README.md
 
 ## June 19th, Day 5, Take a Challenge/ Streamlining
 #### Zohaib
