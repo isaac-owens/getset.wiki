@@ -118,10 +118,14 @@
 #### Danny
   - Finish cumulative score functionality
   - Create final routes and help clean up any issues with data transfers
+    * Create axios calls that will return the proper information to the frontend for rendering
   - Start integration testing and address any mounting issues or runtime inefficiencies on React side mounting
+    * What pages are loading information too slowly
+    * Which queries can be shaved down?  Where can the fat be chopped to streamline speed and efficiency?
 
 #### Kevin
   - Finish remaining page formatting
+    * 
   - Work with Flex to create remaining thunk action creators and thread props for component containers
   - Add any additional textural css, complete effects on all buttons, links, etc.
   - Finish page routing for whole site navigation
